@@ -1,13 +1,13 @@
 {
- "collected_at_utc": "2026-12-22T18:11:04.632899+00:00",
+ "collected_at_utc": "2026-12-22T18:11:40.088395+00:00",
  "stamp": "2026/12/22/1811Z",
  "n_endpoints": 18,
  "n_ok": 18,
  "n_fail": 0,
- "total_bytes_raw": 3346183,
- "total_bytes_xz": 323532,
+ "total_bytes_raw": 3348264,
+ "total_bytes_xz": 326120,
  "collector_version": "1.0",
- "run_id": "51132473592",
+ "run_id": "51132476727",
  "endpoints": [
   {
    "name": "binance_ticker24h_btc",
@@ -19,9 +19,9 @@
    "rows": 1,
    "bytes_raw": 556,
    "bytes_xz": 344,
-   "sha256_raw": "e0237c338b0b785856c40cc54336644705c65a700b9b9258c4959c44d6ae1dc5",
+   "sha256_raw": "6d999b482ef00ce01a7279c0517b97ec80b4d993faeeeff245adcb39341a09c4",
    "file": "binance_ticker24h_btc.json.xz",
-   "ms": 464
+   "ms": 648
   },
   {
    "name": "binance_ticker24h_eth",
@@ -32,10 +32,10 @@
    "http_status": 200,
    "rows": 1,
    "bytes_raw": 551,
-   "bytes_xz": 340,
-   "sha256_raw": "abd94e41506d3d2db58cbcf4cd0e9bd0be504306f0ce15387ff370d971352815",
+   "bytes_xz": 336,
+   "sha256_raw": "0d62e0cb65a5c8ea853acacfd712256690e08c2472451defae5574f611057d6d",
    "file": "binance_ticker24h_eth.json.xz",
-   "ms": 427
+   "ms": 616
   },
   {
    "name": "okx_ticker_swap_btc",
@@ -45,11 +45,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 1,
-   "bytes_raw": 345,
-   "bytes_xz": 280,
-   "sha256_raw": "fbea4d526ed893fb90321202dbe60bddd584bbcd4e4a0188b6fe83eddb406c14",
+   "bytes_raw": 342,
+   "bytes_xz": 276,
+   "sha256_raw": "4a80340b637fb261f3f17d1830b45d23d1b05126236adb30ae9dc13ea3685545",
    "file": "okx_ticker_swap_btc.json.xz",
-   "ms": 310
+   "ms": 198
   },
   {
    "name": "okx_ticker_swap_eth",
@@ -59,11 +59,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 1,
-   "bytes_raw": 344,
-   "bytes_xz": 280,
-   "sha256_raw": "e6c44a8f647f520a85eff765ceccd6d80701a392f2a5c3d4e432effdf575cac6",
+   "bytes_raw": 345,
+   "bytes_xz": 276,
+   "sha256_raw": "de9700d4c4e040d0769f1b59131e51730b2eb048aa5722daa52092dceefc88b7",
    "file": "okx_ticker_swap_eth.json.xz",
-   "ms": 163
+   "ms": 209
   },
   {
    "name": "okx_index_btc",
@@ -75,9 +75,9 @@
    "rows": 1,
    "bytes_raw": 189,
    "bytes_xz": 208,
-   "sha256_raw": "ddd9b29c4d98988fba4166d44385e27ad20d159c5e4dd79722d4375b2468e0eb",
+   "sha256_raw": "68904df42c33a55237e29a80842076c97c289c8916cf88fca3b200e564980412",
    "file": "okx_index_btc.json.xz",
-   "ms": 153
+   "ms": 203
   },
   {
    "name": "okx_index_eth",
@@ -89,9 +89,9 @@
    "rows": 1,
    "bytes_raw": 189,
    "bytes_xz": 204,
-   "sha256_raw": "14c5febc1892613599ce0c4680c89680514408e236f48526f2d532eb0d2d3000",
+   "sha256_raw": "b8e1e92e910b41ee2b1e0bd54223fa8926d4a66b9bf605664c11e83b73e18222",
    "file": "okx_index_eth.json.xz",
-   "ms": 156
+   "ms": 235
   },
   {
    "name": "okx_funding_btc",
@@ -105,7 +105,7 @@
    "bytes_xz": 332,
    "sha256_raw": "b94d5cc08ed72a9c1f7bd3d87aad5beb82617be16240182a3ed813622f058846",
    "file": "okx_funding_btc.json.xz",
-   "ms": 153
+   "ms": 230
   },
   {
    "name": "okx_funding_eth",
@@ -119,7 +119,7 @@
    "bytes_xz": 328,
    "sha256_raw": "d540281d52cccbd536b5fe2aac423a5ff38bac29e355bf292b68969a5cad8eb4",
    "file": "okx_funding_eth.json.xz",
-   "ms": 163
+   "ms": 193
   },
   {
    "name": "okx_funding_hist_btc",
@@ -133,7 +133,7 @@
    "bytes_xz": 1624,
    "sha256_raw": "98b8751242c211d12d345c6d45b54bb2d46a59af63792ba622b992a598735872",
    "file": "okx_funding_hist_btc.json.xz",
-   "ms": 157
+   "ms": 224
   },
   {
    "name": "okx_funding_hist_eth",
@@ -147,7 +147,7 @@
    "bytes_xz": 1624,
    "sha256_raw": "357215f82e75447349c851a358fe3f0357f5d1530174b0a4e240bc74b8da31a3",
    "file": "okx_funding_hist_eth.json.xz",
-   "ms": 157
+   "ms": 200
   },
   {
    "name": "okx_oi_swap_btc",
@@ -159,9 +159,9 @@
    "rows": 1,
    "bytes_raw": 189,
    "bytes_xz": 204,
-   "sha256_raw": "4db8dc7d3a2afac97865f98a56f087c7f090d21d2be2ac62c1bc14d2bca064b7",
+   "sha256_raw": "f506e3c67d33056986380a769b7b36406e95bba05d0abd7049cdef72fd609152",
    "file": "okx_oi_swap_btc.json.xz",
-   "ms": 155
+   "ms": 196
   },
   {
    "name": "okx_oi_swap_eth",
@@ -171,11 +171,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 1,
-   "bytes_raw": 189,
+   "bytes_raw": 186,
    "bytes_xz": 204,
-   "sha256_raw": "bb9195db4a9298b685e41c66cb9ff23508d90404ac14da5fb599dde82adc3ce2",
+   "sha256_raw": "8a9510c157d9e8eabff11f2c3f314d0508f3d42b2adde283cd4489bb5550a6f3",
    "file": "okx_oi_swap_eth.json.xz",
-   "ms": 151
+   "ms": 203
   },
   {
    "name": "okx_optsum_btc",
@@ -185,11 +185,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 1550,
-   "bytes_raw": 912669,
-   "bytes_xz": 123676,
-   "sha256_raw": "a71bdb8cfd2d74cf002bec0e43cdc03a37256c8eb3f5ab399f9bf32d1c9b6d78",
+   "bytes_raw": 912802,
+   "bytes_xz": 123544,
+   "sha256_raw": "3122dab8a9716e4b66dc7ab598b8883b7185a5dc543f4d6e9bb59b65787355a6",
    "file": "okx_optsum_btc.json.xz",
-   "ms": 522
+   "ms": 668
   },
   {
    "name": "okx_optsum_eth",
@@ -199,11 +199,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 1208,
-   "bytes_raw": 712927,
-   "bytes_xz": 98944,
-   "sha256_raw": "6fc52105c52c34b7ba8a13ea0e107fa7eac6c15802cbf95263d5701a89fbafa5",
+   "bytes_raw": 712656,
+   "bytes_xz": 99060,
+   "sha256_raw": "3f5e9c3c1bdf5f1bfe2e04c8f73de953feec1d5fa316de62a4c6fbc52eca3305",
    "file": "okx_optsum_eth.json.xz",
-   "ms": 409
+   "ms": 672
   },
   {
    "name": "okx_opt_oi_btc",
@@ -213,11 +213,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 3548,
-   "bytes_raw": 409187,
-   "bytes_xz": 17448,
-   "sha256_raw": "92d9b27671677ed0f811b6f6bf480eeb6319c939a18e31b2f4a9c41cb019a14c",
+   "bytes_raw": 412093,
+   "bytes_xz": 19096,
+   "sha256_raw": "485bc14d21a81a2b115dd5698452eca505ecaf20e55f2de1b0e537c8e42ed0b2",
    "file": "okx_opt_oi_btc.json.xz",
-   "ms": 212
+   "ms": 299
   },
   {
    "name": "okx_opt_oi_eth",
@@ -227,11 +227,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 3046,
-   "bytes_raw": 347830,
-   "bytes_xz": 14992,
-   "sha256_raw": "7d1e3664272c5bffae0c5f69ac64c213f31a690719a58ca55dc90c1826249299",
+   "bytes_raw": 347907,
+   "bytes_xz": 15184,
+   "sha256_raw": "1bbba1d481ebb482977eec52a6995a692f7035797848544519c49f69ccb471a1",
    "file": "okx_opt_oi_eth.json.xz",
-   "ms": 203
+   "ms": 259
   },
   {
    "name": "deribit_opt_btc",
@@ -241,11 +241,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 964,
-   "bytes_raw": 523185,
-   "bytes_xz": 36612,
-   "sha256_raw": "90cec94d70b386ab00818e075b121a495977fccb987cdbf0b70536589854e4e4",
+   "bytes_raw": 523180,
+   "bytes_xz": 37028,
+   "sha256_raw": "75ac4aef137771b36ea491716852f61e018d26faf67d71df585978d7e8c8faf3",
    "file": "deribit_opt_btc.json.xz",
-   "ms": 334
+   "ms": 250
   },
   {
    "name": "deribit_opt_eth",
@@ -255,11 +255,11 @@
    "ok": true,
    "http_status": 200,
    "rows": 740,
-   "bytes_raw": 397283,
-   "bytes_xz": 25888,
-   "sha256_raw": "befe56f65afb267b668a516e97e4188968a57120c3b74942c44f0bf3a0b96081",
+   "bytes_raw": 396529,
+   "bytes_xz": 26248,
+   "sha256_raw": "ad192f65405083249930108958a10aa3eecf6c97b1e96a7f21f948dfb98061db",
    "file": "deribit_opt_eth.json.xz",
-   "ms": 301
+   "ms": 260
   }
  ]
 }
