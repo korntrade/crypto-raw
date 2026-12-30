@@ -1,8 +1,8 @@
 {
- "last_run_utc": "2026-12-30T18:15:40.475595+00:00",
- "stamp": "2026/12/30/1815Z",
+ "last_run_utc": "2026-12-30T20:15:37.460518+00:00",
+ "stamp": "2026/12/30/2015Z",
  "ok": "18/18",
  "failed": [],
- "bytes_xz_this_run": 314980,
- "run_url": "https://github.com/korntrade/crypto-raw/actions/runs/52810908210"
+ "bytes_xz_this_run": 315640,
+ "run_url": "https://github.com/korntrade/crypto-raw/actions/runs/52831547255"
 }
